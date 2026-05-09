@@ -1,0 +1,2 @@
+let x= "Hello js"
+console.log(x);
